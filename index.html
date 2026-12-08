@@ -1,506 +1,1281 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- SEO   -->
-  <meta name="description"
-    content="Aman Ojha is a Full Stack Developer, Video Editor, and ML Engineer skilled in MERN stack, backend development, real-time applications, and machine learning projects." />
-
-  <meta name="keywords"
-    content="Aman Ojha, Full Stack Developer, MERN Stack Developer, Backend Developer, ML Engineer, Video Editor, Portfolio" />
-
+  <title>Aman Ojha — Full-Stack Software Engineer &amp; Web Developer</title>
+  <meta name="description" content="Official portfolio of Aman Ojha, Full-Stack Software Engineer specializing in Java, React, Node.js, Python, and scalable web &amp; desktop applications." />
+  <meta name="keywords" content="Aman Ojha, Full-Stack Software Engineer, Web Developer, Java, MERN Stack Developer, Backend Developer, ML Engineer, Video Editor, GLA University, Portfolio" />
   <meta name="author" content="Aman Ojha" />
-
-  <meta name="robots" content="index, follow" />
-
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="canonical" href="https://www.amanojhadev.qzz.io/" />
 
-
-  <meta property="og:title" content="Aman Ojha | Full Stack Developer Portfolio" />
-  <meta property="og:description"
-    content="Portfolio of Aman Ojha - Full Stack Developer, Video Editor, and ML Engineer." />
-  <meta property="og:image" content="https://www.amanojhadev.qzz.io/assets/profile-pic.jpg" />
-  <meta property="og:url" content="https://www.amanojhadev.qzz.io/" />
+  <!-- Open Graph & Twitter -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Aman Ojha" />
+  <meta property="og:title" content="Aman Ojha — Full-Stack Software Engineer &amp; Web Developer" />
+  <meta property="og:description" content="Portfolio of Aman Ojha — Full-Stack Software Engineer specializing in Java, MERN, FastAPI, offline Electron desktop software, and ML engineering." />
+  <meta property="og:url" content="https://www.amanojhadev.qzz.io/" />
+  <meta property="og:image" content="https://www.amanojhadev.qzz.io/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aman Ojha — Full-Stack Software Engineer &amp; Web Developer" />
+  <meta name="twitter:description" content="Full-Stack Software Engineer &amp; Web Developer building scalable web platforms, offline Electron apps, and Java/Python backends." />
+  <meta name="twitter:image" content="https://www.amanojhadev.qzz.io/assets/og-image.jpg" />
 
+  <!-- Preload Self-Hosted Fonts & LCP Portrait (Zero CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/jakarta-roman.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/playfair-roman.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/playfair-italic.woff2" crossorigin />
+  <link rel="preload" as="image" type="image/webp" href="./assets/hero-portrait.webp" imagesrcset="./assets/hero-portrait-460.webp 460w, ./assets/hero-portrait.webp 640w" imagesizes="(max-width: 900px) 88vw, 455px" fetchpriority="high" />
 
-  <!-- SEO   -->
-  <title>Aman Ojha | Full Stack Developer</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <style>@font-face{font-family:"Playfair Display";src:url("./assets/fonts/playfair-roman.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}@font-face{font-family:"Playfair Display";src:url("./assets/fonts/playfair-italic.woff2") format("woff2");font-weight:400 700;font-style:italic;font-display:swap}@font-face{font-family:"Plus Jakarta Sans";src:url("./assets/fonts/jakarta-roman.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}:root{--bg-primary:#ffffff;--bg-surface:#f8f9fa;--bg-surface-alt:#f4f5f7;--accent-lavender:#eceaf8;--accent-lavender-alt:#e9e7f6;--text-primary:#141414;--text-charcoal:#1a1a1a;--text-secondary:#4e525c;--text-muted-on-lav:#454854;--border-hairline:#e5e7eb;--border-button:#d1d5db;--accent-indigo:#4b448e;--accent-indigo-deep:#433c82;--font-serif:"Playfair Display",Georgia,"Times New Roman",serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--container-max:1200px;--gutter:clamp(1.25rem,4vw,2.75rem);--radius-sharp:2px;--radius-card:3px;--transition:220ms cubic-bezier(0.22,1,0.36,1)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%;overflow-x:clip}body{background-color:var(--bg-primary);color:var(--text-primary);font-family:var(--font-sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}ul,ol{list-style:none}:focus-visible{outline:2px solid var(--accent-indigo);outline-offset:3px}.skip-link{position:absolute;left:-9999px;top:0;z-index:200;background:var(--text-primary);color:var(--bg-primary);padding:0.75rem 1.25rem;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase}.skip-link:focus{left:1rem;top:1rem}.container{width:100%;max-width:calc(var(--container-max) + var(--gutter) * 2);margin-inline:auto;padding-inline:var(--gutter)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.eyebrow{font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-secondary)}.section-heading{font-family:var(--font-serif);font-size:clamp(2rem,3.3vw,2.75rem);font-weight:500;line-height:1.15;letter-spacing:-0.015em;color:var(--text-primary)}.section-heading em{font-style:italic;font-weight:400;color:var(--accent-indigo)}.inline-editorial-link{color:var(--accent-indigo-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(70,63,133,0.45);transition:color var(--transition),text-decoration-color var(--transition)}.inline-editorial-link:hover{color:var(--text-primary);text-decoration-color:var(--text-primary)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.55rem;font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;border-radius:var(--radius-sharp);padding:0.92rem 1.65rem;border:1px solid transparent;transition:background-color var(--transition),color var(--transition),border-color var(--transition),transform var(--transition);white-space:nowrap}.btn-dark{background-color:var(--text-primary);color:var(--bg-primary);border-color:var(--text-primary)}.btn-dark:hover{background-color:var(--text-charcoal);transform:translateY(-1px)}.btn-outline{background-color:var(--bg-primary);color:var(--text-primary);border-color:var(--border-button)}.btn-outline:hover{border-color:var(--text-primary);background-color:var(--bg-surface);transform:translateY(-1px)}.btn-lavender{background-color:var(--accent-lavender);color:var(--text-primary);border-color:#dcd8f2}.btn-lavender:hover{border-color:var(--accent-indigo);background-color:var(--accent-lavender-alt);transform:translateY(-1px)}.btn-sm{padding:0.74rem 1.25rem}.btn-arrow{transition:transform var(--transition)}.btn:hover .btn-arrow{transform:translateX(3px)}.site-header{position:sticky;top:0;z-index:90;background-color:rgba(255,255,255,0.98);border-bottom:1px solid transparent;transition:border-color var(--transition)}.site-header.is-scrolled{border-bottom-color:var(--border-hairline)}.nav-bar{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:1.25rem}.brand-lockup{display:inline-flex;align-items:center;gap:0.8rem;flex-shrink:0}.brand-mark{width:34px;height:34px;flex-shrink:0}.brand-text{display:flex;flex-direction:column;line-height:1.15}.brand-name{font-size:12.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-primary)}.brand-role{font-size:9px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-secondary);margin-top:2px}.nav-links{display:flex;align-items:center;gap:clamp(0.85rem,1.45vw,1.45rem)}.nav-link{position:relative;font-size:10.5px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--text-secondary);padding-block:0.45rem;white-space:nowrap;transition:color var(--transition)}.nav-link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background-color:var(--text-primary);transform:scaleX(0);transform-origin:center;transition:transform var(--transition)}.nav-link:hover,.nav-link.is-active{color:var(--text-primary)}.nav-link.is-active::after,.nav-link:hover::after{transform:scaleX(1)}.nav-actions{display:flex;align-items:center;gap:0.75rem;flex-shrink:0}.menu-toggle{display:none;width:42px;height:42px;align-items:center;justify-content:center;background:transparent;border:1px solid var(--border-hairline);border-radius:var(--radius-sharp);color:var(--text-primary)}.mobile-drawer{position:fixed;inset:0;z-index:120;display:flex;justify-content:flex-end;pointer-events:none;visibility:hidden;transition:visibility 0s linear 240ms}.mobile-drawer.is-open{pointer-events:auto;visibility:visible;transition:visibility 0s linear 0s}.mobile-drawer__backdrop{position:absolute;inset:0;background-color:rgba(20,20,20,0.35);opacity:0;transition:opacity 240ms ease}.mobile-drawer.is-open .mobile-drawer__backdrop{opacity:1}.mobile-drawer__panel{position:relative;width:min(340px,86vw);height:100%;overflow-y:auto;background-color:var(--bg-primary);border-left:1px solid var(--border-hairline);padding:1.5rem 1.75rem 2.25rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem;transform:translateX(100%);transition:transform 240ms cubic-bezier(0.22,1,0.36,1)}.mobile-drawer.is-open .mobile-drawer__panel{transform:translateX(0)}.mobile-drawer__head{display:flex;align-items:center;justify-content:space-between;padding-bottom:1.25rem;border-bottom:1px solid var(--border-hairline)}.mobile-drawer__close{width:38px;height:38px;border:1px solid var(--border-hairline);background:var(--bg-primary);color:var(--text-primary);display:inline-flex;align-items:center;justify-content:center;border-radius:var(--radius-sharp)}.mobile-drawer__links{display:flex;flex-direction:column;gap:0.15rem;margin-top:1rem}.mobile-drawer__link{display:flex;align-items:center;justify-content:space-between;padding:0.78rem 0;font-size:11.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-secondary);border-bottom:1px solid var(--border-hairline)}.mobile-drawer__link.is-active{color:var(--text-primary)}.hero-section{padding-top:clamp(1.25rem,3vw,2.5rem);padding-bottom:0;border-bottom:1px solid #f0f1f4}.hero-grid{display:grid;grid-template-columns:1.18fr 0.92fr;align-items:end;gap:clamp(2rem,4vw,3.5rem)}.hero-content{padding-bottom:clamp(2.5rem,4.5vw,3.75rem);align-self:center;min-width:0}.hero-eyebrow{margin-bottom:0.75rem;color:var(--accent-indigo-deep)}.hero-name-h1{font-family:var(--font-sans);font-size:clamp(3.15rem,6.2vw,5.1rem);font-weight:800;line-height:1.02;letter-spacing:-0.035em;color:var(--text-primary);margin-bottom:0.9rem}.hero-role{font-family:var(--font-serif);font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:500;line-height:1.3;color:var(--text-charcoal);margin-bottom:0.75rem}.hero-role em{font-style:italic;color:var(--accent-indigo)}.hero-subtitle{font-size:14.5px;line-height:1.65;color:var(--text-secondary);max-width:490px;margin-bottom:1.4rem}.hero-social-row{display:flex;flex-wrap:wrap;align-items:center;gap:0.65rem;margin-bottom:1.5rem}.social-pill-btn{display:inline-flex;align-items:center;gap:0.55rem;background-color:var(--bg-surface);border:1px solid var(--border-button);border-radius:var(--radius-sharp);padding:0.58rem 1rem;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-primary);transition:background-color var(--transition),border-color var(--transition),transform var(--transition)}.social-pill-btn:hover{background-color:var(--accent-lavender);border-color:var(--accent-indigo);transform:translateY(-1px)}.hero-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem}.scroll-indicator{display:inline-flex;flex-direction:column;align-items:flex-start;gap:0.45rem;margin-top:clamp(2rem,3.5vw,2.75rem);font-size:9.5px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-secondary);transition:color var(--transition)}.scroll-indicator:hover{color:var(--text-primary)}.scroll-indicator__line{display:inline-flex;align-items:center;gap:0.35rem}.hero-visual{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:440px;min-width:0}.hero-circle{position:absolute;width:clamp(290px,31vw,395px);height:clamp(290px,31vw,395px);border-radius:50%;background-color:var(--accent-lavender);bottom:14%;left:47%;transform:translateX(-50%);z-index:1}.hero-dots{position:absolute;right:0;top:22%;width:112px;height:168px;z-index:1;background-image:radial-gradient(#d5d3e8 1.5px,transparent 1.5px);background-size:14px 14px;opacity:0.75;pointer-events:none}.hero-portrait-wrap{position:relative;z-index:2;width:min(100%,455px)}.hero-portrait{width:100%;height:auto;display:block;object-fit:cover;object-position:top center}.hero-seal{position:absolute;top:5%;right:2%;z-index:3;width:116px;height:116px;display:grid;place-items:center;pointer-events:none}.hero-seal__ring{width:100%;height:100%;will-change:transform;animation:seal-spin 26s linear infinite}.hero-seal__center{position:absolute;inset:0;display:grid;place-items:center}@keyframes seal-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.hero-seal__ring{animation:none}html{scroll-behavior:auto}}.section-block{padding-block:clamp(3.75rem,6.5vw,5.25rem)}.section-surface{background-color:var(--bg-surface);border-top:1px solid #f0f1f4;border-bottom:1px solid #f0f1f4}.section-header-row{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:clamp(2rem,3.5vw,2.75rem)}.section-header-row .eyebrow{margin-bottom:0.55rem}.text-link-arrow{display:inline-flex;align-items:center;gap:0.45rem;font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-primary);min-height:28px;padding-block:0.25rem;border-bottom:1px solid transparent;transition:border-color var(--transition),gap var(--transition)}.text-link-arrow:hover{border-bottom-color:var(--text-primary);gap:0.65rem}.about-section{background-color:var(--bg-surface);border-bottom:1px solid #f0f1f4;padding-block:clamp(3.75rem,6.5vw,5.25rem)}.about-grid{display:grid;grid-template-columns:1.18fr 0.9fr 0.85fr;gap:clamp(2rem,3.5vw,3rem);align-items:start}.about-statement{min-width:0}.about-statement .eyebrow{margin-bottom:0.85rem}.about-quote{font-family:var(--font-serif);font-size:clamp(1.6rem,4.5vw,2.15rem);font-weight:500;line-height:1.24;color:var(--text-primary);margin-bottom:1.2rem}.about-copy{font-size:14px;line-height:1.72;color:var(--text-secondary);margin-bottom:0.95rem}.about-copy strong{color:var(--text-charcoal);font-weight:600}.edu-strip{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;margin-block:1.25rem 1.35rem}.edu-box{background-color:var(--bg-primary);border:1px solid var(--border-hairline);border-radius:var(--radius-card);padding:0.9rem 1rem}.edu-box__label{font-size:9.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-indigo-deep);margin-bottom:0.25rem}.edu-box__title{font-size:13px;font-weight:700;color:var(--text-primary);line-height:1.35}.edu-box__meta{font-size:12px;color:var(--text-secondary);margin-top:0.15rem}.signature-wrap{margin-bottom:1.15rem}.signature-svg{width:152px;height:auto;color:var(--text-charcoal)}.about-quick-links{display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem}.desk-frame-wrap{border-radius:var(--radius-card);overflow:hidden;border:1px solid var(--border-hairline);background-color:var(--bg-primary);min-width:0}.desk-frame-img{width:100%;height:auto;object-fit:cover}.desk-caption{padding:0.85rem 1rem;border-top:1px solid var(--border-hairline);font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-secondary);text-align:center;background-color:var(--bg-primary)}.metrics-list{display:flex;flex-direction:column;min-width:0;background-color:var(--bg-primary);border:1px solid var(--border-hairline);border-radius:var(--radius-card);padding:0.5rem 1.35rem}.metric-row{display:flex;align-items:center;gap:0.9rem;padding-block:1.1rem;border-bottom:1px solid var(--border-hairline)}.metric-row:last-child{border-bottom:none}.metric-icon{width:32px;height:32px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;color:var(--accent-indigo)}.metric-value{font-family:var(--font-serif);font-size:clamp(1.7rem,2.2vw,2.05rem);font-weight:500;line-height:1;color:var(--text-primary);min-width:62px}.metric-label{font-size:10.5px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--text-secondary);line-height:1.4}.skills-grid{background-color:var(--bg-surface);border:1px solid var(--border-hairline);border-radius:var(--radius-card);display:grid;grid-template-columns:repeat(4,1fr)}.skill-col{padding:clamp(1.5rem,2.5vw,2rem);border-right:1px solid var(--border-hairline);min-width:0}.skill-col:last-child{border-right:none}.skill-col__head{display:flex;align-items:center;gap:0.65rem;margin-bottom:1.15rem}.skill-icon-box{width:32px;height:32px;border-radius:4px;background-color:var(--accent-lavender);color:var(--accent-indigo);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.skill-col__title{font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-primary)}.skill-tags{display:flex;flex-wrap:wrap;gap:0.5rem}.skill-tag{background-color:var(--bg-primary);border:1px solid var(--border-hairline);border-radius:var(--radius-sharp);padding:0.4rem 0.72rem;font-size:12px;font-weight:500;color:var(--text-charcoal);transition:border-color var(--transition),background-color var(--transition)}.skill-tag:hover{border-color:var(--text-primary);background-color:var(--accent-lavender)}.exp-list{border-top:1px solid var(--border-hairline)}.exp-row{display:grid;grid-template-columns:0.42fr 1fr;gap:clamp(1rem,3vw,2.75rem);padding-block:clamp(1.5rem,2.5vw,2rem);border-bottom:1px solid var(--border-hairline);align-items:start}.exp-meta{min-width:0}.exp-period{font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-indigo-deep);margin-bottom:0.35rem}.exp-org{font-size:13.5px;font-weight:600;color:var(--text-secondary)}.exp-body{min-width:0}.exp-role{font-family:var(--font-serif);font-size:clamp(1.3rem,2vw,1.55rem);font-weight:500;color:var(--text-primary);margin-bottom:0.5rem}.exp-desc{font-size:14px;line-height:1.68;color:var(--text-secondary);max-width:700px}.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}.work-card{display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--border-hairline);background-color:var(--bg-primary);border-radius:var(--radius-card);overflow:hidden;min-width:0;transition:border-color var(--transition),transform var(--transition)}.work-card:hover{border-color:var(--text-primary);transform:translateY(-2px)}.project-thumb{display:block;aspect-ratio:4 / 3;width:100%;background-color:var(--bg-surface-alt);overflow:hidden;border-bottom:1px solid #eceef2}.project-thumb img{width:100%;height:100%;object-fit:cover;transition:transform 380ms cubic-bezier(0.22,1,0.36,1)}.work-card:hover .project-thumb img{transform:scale(1.035)}.work-card__body{padding:1.35rem 1.35rem 1.45rem;display:flex;flex-direction:column;justify-content:space-between;flex:1;gap:1rem}.work-card__title{font-size:12.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-primary);margin-bottom:0.25rem}.work-card__title a:hover{color:var(--accent-indigo)}.work-card__subtitle{font-size:11.5px;font-weight:600;color:var(--accent-indigo-deep);margin-bottom:0.65rem}.work-card__desc{font-size:13.5px;line-height:1.62;color:var(--text-secondary)}.tag-row{display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.85rem}.tag-pill{font-size:10px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;background-color:var(--accent-lavender);color:var(--accent-indigo-deep);padding:0.26rem 0.55rem;border-radius:var(--radius-sharp)}.work-card__links{display:flex;flex-wrap:wrap;align-items:center;gap:0.65rem 1rem;padding-top:0.9rem;border-top:1px solid var(--border-hairline)}.card-action-link{display:inline-flex;align-items:center;min-height:28px;font-size:10.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-primary);transition:color var(--transition)}.card-action-link:hover{color:var(--accent-indigo)}.card-action-link--muted{color:var(--text-secondary)}.achievements-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.35rem}.ach-card{background-color:var(--bg-primary);border:1px solid var(--border-hairline);border-radius:var(--radius-card);padding:1.5rem;display:flex;flex-direction:column;gap:0.7rem;min-width:0}.ach-icon{width:36px;height:36px;border-radius:4px;background-color:var(--accent-lavender);color:var(--accent-indigo);display:inline-flex;align-items:center;justify-content:center}.ach-kicker{font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-indigo-deep)}.ach-title{font-family:var(--font-serif);font-size:1.2rem;font-weight:500;line-height:1.28;color:var(--text-primary)}.ach-desc{font-size:13px;line-height:1.62;color:var(--text-secondary)}.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}.blog-card{border:1px solid var(--border-hairline);background:var(--bg-primary);border-radius:var(--radius-card);padding:1.65rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.15rem;min-width:0;transition:border-color var(--transition),transform var(--transition)}.blog-card:hover{border-color:var(--text-primary);transform:translateY(-2px)}.blog-card__meta{display:flex;align-items:center;justify-content:space-between;gap:0.65rem;font-size:11px;color:var(--text-secondary);margin-bottom:0.8rem}.blog-card__title{font-family:var(--font-serif);font-size:1.35rem;font-weight:500;line-height:1.28;color:var(--text-primary);margin-bottom:0.65rem}.blog-card__excerpt{font-size:13.5px;line-height:1.65;color:var(--text-secondary)}.cta-banner-section{padding-block:clamp(2rem,4vw,3.25rem) clamp(2.5rem,4.5vw,3.75rem)}.cta-banner{background-color:var(--accent-lavender);border-radius:var(--radius-card);padding:clamp(2rem,4vw,3rem) clamp(1.75rem,4.5vw,3.5rem);display:flex;align-items:center;justify-content:space-between;gap:2rem}.cta-banner .eyebrow{color:var(--text-muted-on-lav);margin-bottom:0.55rem}.cta-banner__title{font-family:var(--font-serif);font-size:clamp(1.65rem,2.8vw,2.3rem);font-weight:500;line-height:1.2;color:var(--text-primary)}.site-footer{border-top:1px solid var(--border-hairline);padding-top:clamp(3rem,5vw,4rem);padding-bottom:2.25rem;background-color:var(--bg-primary)}.footer-grid{display:grid;grid-template-columns:1.35fr 0.75fr 1fr 1.25fr 1.1fr;gap:2rem;padding-bottom:3rem}.footer-grid>*{min-width:0}.footer-brand-desc{font-size:13px;line-height:1.65;color:var(--text-secondary);margin-top:1rem;max-width:245px}.footer-heading{font-size:10.5px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-primary);margin-bottom:1.15rem}.footer-list{display:flex;flex-direction:column;gap:0.25rem}.footer-link,.footer-text{font-size:13px;color:var(--text-secondary);transition:color var(--transition)}.footer-link{display:inline-flex;align-items:center;min-height:26px}.footer-link:hover{color:var(--text-primary)}.footer-contact-row{display:flex;align-items:flex-start;gap:0.65rem;font-size:13px;color:var(--text-secondary);margin-bottom:0.7rem}.footer-contact-row svg{flex-shrink:0;margin-top:3px;color:var(--text-primary)}.social-icons{display:flex;flex-wrap:wrap;align-items:center;gap:0.55rem}.social-icon-link{width:34px;height:34px;border-radius:50%;border:1px solid var(--border-hairline);display:inline-flex;align-items:center;justify-content:center;color:var(--text-primary);background-color:var(--bg-primary);transition:background-color var(--transition),color var(--transition),border-color var(--transition),transform var(--transition)}.social-icon-link:hover{background-color:var(--text-primary);color:var(--bg-primary);border-color:var(--text-primary);transform:translateY(-2px)}.footer-bottom{display:flex;align-items:center;justify-content:center;gap:1.5rem;padding-top:1.75rem;text-align:center}.footer-bottom::before,.footer-bottom::after{content:"";flex:1;height:1px;background-color:var(--border-hairline)}.footer-bottom__copy{font-size:12px;color:var(--text-secondary);white-space:nowrap}.contact-drawer{position:fixed;inset:0;z-index:150;display:flex;justify-content:flex-end;pointer-events:none;visibility:hidden;transition:visibility 0s linear 260ms}.contact-drawer.is-open{pointer-events:auto;visibility:visible;transition:visibility 0s linear 0s}.contact-drawer__backdrop{position:absolute;inset:0;background-color:rgba(20,20,20,0.42);opacity:0;transition:opacity 260ms ease}.contact-drawer.is-open .contact-drawer__backdrop{opacity:1}.contact-drawer__panel{position:relative;width:min(480px,100vw);height:100%;overflow-y:auto;background-color:var(--bg-primary);border-left:1px solid var(--border-hairline);padding:clamp(1.75rem,3.5vw,2.5rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem;transform:translateX(100%);transition:transform 260ms cubic-bezier(0.22,1,0.36,1)}.contact-drawer.is-open .contact-drawer__panel{transform:translateX(0)}.drawer-header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border-hairline)}.drawer-title{font-family:var(--font-serif);font-size:1.85rem;font-weight:500;color:var(--text-primary);margin-top:0.35rem}.email-copy-card{display:flex;align-items:center;justify-content:space-between;gap:1rem;background-color:var(--accent-lavender);padding:1rem 1.15rem;border-radius:var(--radius-card);margin-block:1.25rem}.email-copy-card__addr{font-size:13.5px;font-weight:600;color:var(--text-primary);word-break:break-all}.copy-btn{border:1px solid var(--text-primary);background:var(--bg-primary);color:var(--text-primary);font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;padding:0.45rem 0.75rem;border-radius:var(--radius-sharp);flex-shrink:0}.copy-btn:hover{background:var(--text-primary);color:var(--bg-primary)}.contact-form{display:flex;flex-direction:column;gap:1rem}.form-field{display:flex;flex-direction:column;gap:0.4rem}.form-label{font-size:10.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-primary)}.form-input,.form-textarea{width:100%;font-family:inherit;font-size:14px;color:var(--text-primary);background-color:var(--bg-surface);border:1px solid var(--border-button);border-radius:var(--radius-sharp);padding:0.75rem 0.9rem;transition:border-color var(--transition),background-color var(--transition)}.form-input:focus,.form-textarea:focus{outline:none;border-color:var(--accent-indigo);background-color:var(--bg-primary)}.form-status{font-size:13px;color:var(--accent-indigo-deep);min-height:1.25rem}@media (max-width:1080px){.nav-links,.nav-actions .btn{display:none}.menu-toggle{display:inline-flex}.skills-grid,.achievements-grid{grid-template-columns:repeat(2,1fr)}.skill-col:nth-child(2){border-right:none}.skill-col:nth-child(1),.skill-col:nth-child(2){border-bottom:1px solid var(--border-hairline)}.work-grid,.blog-grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr 1fr}.metrics-list{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,1fr);gap:0 2rem;padding-block:0.25rem}.metric-row:nth-last-child(2){border-bottom:none}.footer-grid{grid-template-columns:repeat(3,1fr)}}@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.5rem}.hero-content{padding-bottom:0.5rem}.hero-visual{min-height:360px}.hero-portrait-wrap{width:min(88vw,390px)}.hero-seal{width:96px;height:96px;top:4%;right:4%}.exp-row{grid-template-columns:1fr;gap:0.65rem}}@media (max-width:640px){.skills-grid,.achievements-grid,.work-grid,.blog-grid,.about-grid,.metrics-list,.edu-strip,.footer-grid{grid-template-columns:1fr}.skill-col{border-right:none;border-bottom:1px solid var(--border-hairline)}.skill-col:last-child{border-bottom:none}.metric-row:nth-last-child(2){border-bottom:1px solid var(--border-hairline)}.section-header-row{flex-direction:column;align-items:flex-start}.cta-banner{flex-direction:column;align-items:flex-start}.scroll-indicator{margin-top:1.5rem}.footer-bottom__copy{white-space:normal}}</style>
+  <script defer src="./script.min.js"></script>
 
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="mediaqueries.css" />
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=2" />
+  <!-- Entity & Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.amanojhadev.qzz.io/#website",
+        "url": "https://www.amanojhadev.qzz.io/",
+        "name": "Aman Ojha",
+        "alternateName": ["amanojhadev", "Aman Ojha Portfolio"],
+        "publisher": { "@id": "https://www.amanojhadev.qzz.io/#person" },
+        "description": "Official portfolio, software engineering case studies, and technical blog of Aman Ojha."
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.amanojhadev.qzz.io/#person",
+        "name": "Aman Ojha",
+        "alternateName": ["amanojhadev", "amanojha965"],
+        "url": "https://www.amanojhadev.qzz.io/",
+        "image": "https://www.amanojhadev.qzz.io/assets/hero-portrait.webp",
+        "email": "mailto:amanojha965@gmail.com",
+        "jobTitle": "Full-Stack Software Engineer",
+        "description": "Full-Stack Software Engineer specializing in Java, Data Structures & Algorithms, React, Node.js, Python, and offline desktop applications.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mathura / Noida",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "GLA University"
+        },
+        "sameAs": [
+          "https://github.com/amanojha965",
+          "https://www.linkedin.com/in/aman-ojha-39688b253",
+          "https://www.instagram.com/aman_ojha965"
+        ],
+        "knowsAbout": [
+          "Full-Stack Web Development",
+          "Java",
+          "Data Structures and Algorithms",
+          "React.js",
+          "Next.js",
+          "Node.js",
+          "Express.js",
+          "Python",
+          "FastAPI",
+          "Electron.js",
+          "MongoDB",
+          "SQLite",
+          "Socket.io",
+          "System Design",
+          "Technical SEO"
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://www.amanojhadev.qzz.io/#profilepage",
+        "url": "https://www.amanojhadev.qzz.io/",
+        "name": "Aman Ojha — Full-Stack Software Engineer & Web Developer",
+        "mainEntity": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Selected Software Engineering Projects",
+        "itemListElement": [
+          {
+            "@type": "SoftwareApplication",
+            "position": 1,
+            "name": "Cheesy Notes",
+            "applicationCategory": "DesktopApplication",
+            "operatingSystem": "Windows 10, Windows 11",
+            "url": "https://www.amanojhadev.qzz.io/projects/cheesy-notes/",
+            "sameAs": "https://cheesy-notes-website.onrender.com/",
+            "downloadUrl": "https://cheesy-notes-website.onrender.com/download",
+            "installUrl": "https://cheesy-notes-website.onrender.com/download",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 2,
+            "name": "Retail Analytics Engine",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "url": "https://www.amanojhadev.qzz.io/projects/retail-analytics-engine/",
+            "sameAs": "https://analytics-frontend-fpu0.onrender.com",
+            "codeRepository": "https://github.com/amanojha965/Analytics-Dashboard-System",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 3,
+            "name": "Real-Time Chat Application (Chatty E2EE)",
+            "applicationCategory": "CommunicationApplication",
+            "operatingSystem": "Web",
+            "url": "https://www.amanojhadev.qzz.io/projects/chatty-e2ee/",
+            "sameAs": "https://chat-app-gxsl.onrender.com/login",
+            "codeRepository": "https://github.com/amanojha965/Real-Time-Chat-Application-Socket.io-Integration-/tree/Aman-dev",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 4,
+            "name": "Expense Tracker (ExpenseIQ)",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Web",
+            "url": "https://www.amanojhadev.qzz.io/projects/expense-tracker/",
+            "sameAs": "https://expense-tracker-ahhl.onrender.com/auth/login",
+            "codeRepository": "https://github.com/amanojha965/expense_tracker",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 5,
+            "name": "House Price Prediction Model",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Cross-Platform",
+            "url": "https://www.amanojhadev.qzz.io/projects/house-price-prediction/",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 6,
+            "name": "Quantum Portfolio Optimizer",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Cross-Platform",
+            "url": "https://www.amanojhadev.qzz.io/projects/quantum-portfolio-optimizer/",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          }
+        ]
+      },
+      {
+        "@type": "Blog",
+        "@id": "https://www.amanojhadev.qzz.io/blog/#blog",
+        "url": "https://www.amanojhadev.qzz.io/blog/",
+        "name": "Aman Ojha Engineering Blog",
+        "author": { "@id": "https://www.amanojhadev.qzz.io/#person" },
+        "blogPost": [
+          {
+            "@type": "BlogPosting",
+            "headline": "Designing Offline-First Desktop Apps with Electron & SQLite WAL Mode",
+            "datePublished": "2026-11-18",
+            "url": "https://www.amanojhadev.qzz.io/blog/offline-first-sqlite-wal-electron/",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Low-Latency Real-Time Presence & Messaging with Socket.io and Node.js",
+            "datePublished": "2026-10-04",
+            "url": "https://www.amanojhadev.qzz.io/blog/scaling-realtime-websockets-socketio-mern/",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Technical SEO & Core Web Vitals: Achieving 100/100 Lighthouse Without Bloat",
+            "datePublished": "2026-08-22",
+            "url": "https://www.amanojhadev.qzz.io/blog/achieving-100-lighthouse-core-web-vitals/",
+            "author": { "@id": "https://www.amanojhadev.qzz.io/#person" }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-
 <body>
-  <nav id="desktop-nav">
-    <div class="logo">
-      <img src="./assets/logo.jpg" alt="Aman Ojha Full Stack Developer profile photo" class="logo-img" />
-      <span>Aman Ojha</span>
-    </div>
-    <div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#leadership">Leadership</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <nav id="hamburger-nav">
-    <div class="logo">Aman Ojha</div>
-    <div class="hamburger-menu">
-      <div class="hamburger-icon" onclick="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
+  <!-- SECTION 1: MINIMALIST TOP NAVIGATION BAR -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#home" class="brand-lockup">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M4.5 29L13.5 7H16.5L25.5 29M8.2 21.5H21.8" stroke="#141414" stroke-width="2" stroke-linecap="square" />
+          <circle cx="25.5" cy="21" r="6.5" stroke="#5B549E" stroke-width="1.8" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">AMAN OJHA</span>
+          <span class="brand-role">FULL-STACK DEVELOPER</span>
+        </span>
+      </a>
 
-      <div class="menu-links">
-        <li><a href="#about" onclick="toggleMenu()">About</a></li>
-        <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
-        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-        <li><a href="#leadership" onclick="toggleMenu()">Leadership</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-      </div>
-    </div>
-  </nav>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active" data-section="home">HOME</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">ABOUT</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">SKILLS</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">EXPERIENCE</a></li>
+          <li><a href="#work" class="nav-link" data-section="work">WORK</a></li>
+          <li><a href="#achievements" class="nav-link" data-section="achievements">ACHIEVEMENTS</a></li>
+          <li><a href="./blog/" class="nav-link">BLOG</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">CONTACT</a></li>
+        </ul>
+      </nav>
 
-  <section id="profile">
-    <div class="section__pic-container">
-      <img src="./assets/profile-pic.jpg" alt="Aman Ojha Full Stack Developer profile photo" />
-    </div>
-
-    <div class="section__text">
-      <p class="section__text__p1">Hello, I'm</p>
-      <h1 class="title">Aman Ojha</h1>
-      <p class="section__text__p2">Full Stack Developer | Video Editor | ML Engineer </p>
-
-      <div class="btn-container">
-        <button class="btn btn-color-2" onclick="window.open('./assets/Aman_resume.pdf')">
-          Download CV
+      <div class="nav-actions">
+        <button type="button" class="btn btn-dark btn-sm" data-open-contact>
+          LET'S TALK <span class="btn-arrow" aria-hidden="true">→</span>
         </button>
-
-        <button class="btn btn-color-1" onclick="location.href='./#contact'">
-          Contact Info
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
         </button>
       </div>
+    </div>
+  </header>
 
-      <div id="socials-container">
-        <img src="./assets/linkedin.png" alt="Aman Ojha LinkedIn profile" class="icon"
-          onclick="window.open('https://www.linkedin.com/in/aman-ojha-39688b253', '_blank')" />
-
-        <img src="./assets/github.png" alt="Aman Ojha GitHub profile" class="icon"
-          onclick="window.open('https://github.com/amanojha965', '_blank')" />
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer__backdrop" data-drawer-backdrop></div>
+    <div class="mobile-drawer__panel">
+      <div>
+        <div class="mobile-drawer__head">
+          <span class="brand-name">AMAN OJHA</span>
+          <button type="button" id="mobile-drawer-close" class="mobile-drawer__close" aria-label="Close navigation menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-drawer__links">
+          <li><a href="#home" class="mobile-drawer__link is-active">Home <span aria-hidden="true">→</span></a></li>
+          <li><a href="#about" class="mobile-drawer__link">About <span aria-hidden="true">→</span></a></li>
+          <li><a href="#skills" class="mobile-drawer__link">Skills <span aria-hidden="true">→</span></a></li>
+          <li><a href="#experience" class="mobile-drawer__link">Experience <span aria-hidden="true">→</span></a></li>
+          <li><a href="#work" class="mobile-drawer__link">Work <span aria-hidden="true">→</span></a></li>
+          <li><a href="#achievements" class="mobile-drawer__link">Achievements <span aria-hidden="true">→</span></a></li>
+          <li><a href="./blog/" class="mobile-drawer__link">Blog <span aria-hidden="true">→</span></a></li>
+          <li><a href="#contact" class="mobile-drawer__link">Contact <span aria-hidden="true">→</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <button type="button" class="btn btn-dark" style="width:100%" data-open-contact>
+          LET'S TALK <span class="btn-arrow" aria-hidden="true">→</span>
+        </button>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section id="about">
-    <p class="section__text__p1">Get To Know More</p>
-    <h1 class="title">About Me</h1>
+  <main id="main-content">
+    <!-- SECTION 2: SPLIT EDITORIAL HERO SECTION (NAME-FIRST + GITHUB & LINKEDIN ABOVE FOLD) -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">HELLO, I AM</p>
+          <h1 class="hero-name-h1">Aman Ojha</h1>
+          <p class="hero-role">
+            Full-Stack Software Engineer • <em>Java &amp; MERN Specialist</em>
+          </p>
+          <p class="hero-subtitle">
+            Aman Ojha is a Full-Stack Software Engineer pursuing B.Tech CSE at GLA University—building
+            scalable web apps, offline Electron tools, and ML systems in Java, React, Node.js, and Python.
+          </p>
 
-    <div class="section-container">
-      <div class="section__picc-container">
-        <img src="./assets/about2.png" alt="Aman Ojha about picture" class="about-pic" />
-      </div>
+          <!-- Immediate Social Action Row right at starting -->
+          <div class="hero-social-row" aria-label="Developer profiles">
+            <a
+              href="https://github.com/amanojha965"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill-btn"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-6 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              <span>GITHUB</span>
+              <span aria-hidden="true">↗</span>
+            </a>
 
-      <div class="about-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <img src="./assets/experience.png" alt="Experience icon" class="icon" />
-            <h3>Experience</h3>
-            <p>
-              Freelance Web Developer<br />
-              Freelance Video Editor<br />
-              Operations Assistant
-            </p>
+            <a
+              href="https://www.linkedin.com/in/aman-ojha-39688b253"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill-btn"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LINKEDIN</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
 
-          <div class="details-container">
-            <img src="./assets/education.png" alt="Education icon" class="icon" />
-            <h3>Education</h3>
-            <p>
-              B.Tech CSE<br />
-              GLA University, Mathura<br />
-              Expected 2027
-            </p>
+          <div class="hero-cta-row">
+            <a href="#work" class="btn btn-dark">
+              VIEW MY WORK <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="./assets/Aman_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              DOWNLOAD RESUME <span aria-hidden="true">↓</span>
+            </a>
           </div>
+
+          <a href="#about" class="scroll-indicator">
+            <span>SCROLL DOWN</span>
+            <span class="scroll-indicator__line" aria-hidden="true">
+              <svg width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="1.3">
+                <line x1="7" y1="0" x2="7" y2="19" />
+                <polyline points="2.5,14.5 7,19.5 11.5,14.5" />
+              </svg>
+            </span>
+          </a>
         </div>
 
-        <div class="text-container">
-          <p>
+        <div class="hero-visual">
+          <div class="hero-circle" aria-hidden="true"></div>
+          <div class="hero-dots" aria-hidden="true"></div>
+
+          <!-- Floating Circular Rotating Seal -->
+          <div class="hero-seal" aria-hidden="true">
+            <svg class="hero-seal__ring" viewBox="0 0 140 140" width="116" height="116">
+              <defs>
+                <path id="sealPath" d="M 70,70 m -50,0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0" />
+              </defs>
+              <circle cx="70" cy="70" r="64" fill="rgba(255,255,255,0.9)" stroke="#E5E7EB" stroke-width="1" />
+              <text fill="#525660" font-size="8.6" font-weight="600" letter-spacing="3.55">
+                <textPath href="#sealPath" startOffset="1%" textLength="302">• AMAN OJHA • FULL-STACK DEVELOPER </textPath>
+              </text>
+            </svg>
+            <div class="hero-seal__center">
+              <svg width="34" height="24" viewBox="0 0 42 28" fill="none">
+                <path d="M5 23C9 14 14 5 17 5C19 5 16 17 19 22M10 16.5C14 15.5 19 15 22 15M27 8C23 11 22 18 26 21C30 23 35 19 36 13C37 8 32 6 27 8Z" stroke="#5B549E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="hero-portrait-wrap">
+            <img
+              src="./assets/hero-portrait.webp"
+              srcset="./assets/hero-portrait-460.webp 460w, ./assets/hero-portrait.webp 640w"
+              sizes="(max-width: 900px) 88vw, 455px"
+              width="640"
+              height="647"
+              fetchpriority="high"
+              decoding="async"
+              alt="Aman Ojha - Full-Stack Software Engineer"
+              class="hero-portrait"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROPER ABOUT ME SECTION RIGHT AT THE START -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-statement">
+          <p class="eyebrow">ABOUT ME</p>
+          <h2 class="about-quote">
+            Building clean, functional, and <em>impactful digital solutions.</em>
+          </h2>
+
+          <p class="about-copy">
             Hi, I’m <strong>Aman Ojha</strong>, a <strong>Computer Science Engineering student</strong>
             focused on <strong>Full Stack Development</strong>, <strong>real-time web applications</strong>,
             and <strong>machine learning projects</strong>. I build responsive frontend interfaces,
             backend APIs, database-driven applications, and practical web solutions using technologies like
             <strong>React.js</strong>, <strong>Node.js</strong>, <strong>Express.js</strong>,
             <strong>MongoDB</strong>, <strong>REST APIs</strong>, <strong>WebSockets</strong>,
-            and <strong>Socket.io</strong>.
-            <br /><br />
+            and <strong>Socket.io</strong>—alongside desktop and analytics products such as
+            <a href="https://cheesy-notes-website.onrender.com/" target="_blank" rel="noopener noreferrer" class="inline-editorial-link">Cheesy Notes</a>
+            (<a href="https://cheesy-notes-website.onrender.com/features" target="_blank" rel="noopener noreferrer" class="inline-editorial-link">Features</a>,
+            <a href="https://cheesy-notes-website.onrender.com/download" target="_blank" rel="noopener noreferrer" class="inline-editorial-link">Download</a>,
+            <a href="https://cheesy-notes-website.onrender.com/docs" target="_blank" rel="noopener noreferrer" class="inline-editorial-link">Docs</a>)
+            and
+            <a href="https://analytics-frontend-fpu0.onrender.com" target="_blank" rel="noopener noreferrer" class="inline-editorial-link">Retail Analytics</a>.
+          </p>
 
+          <p class="about-copy">
             Along with development, I also work as a <strong>freelance video editor</strong>,
             creating social media and promotional content using <strong>DaVinci Resolve</strong>
             and <strong>CapCut</strong>. I have also completed <strong>AI/ML project</strong>-based learning and built
             a machine learning project, <strong>House Price Prediction Model</strong>, using
             <strong>Python</strong>, <strong>Pandas</strong>, <strong>NumPy</strong>, and
             <strong>Scikit-learn</strong>.
-            <br /><br />
+          </p>
 
+          <p class="about-copy">
             I enjoy solving real problems, improving user experience, and creating
             <strong>clean, functional, and impactful digital solutions</strong>.
           </p>
+
+          <div class="edu-strip">
+            <div class="edu-box">
+              <div class="edu-box__label">EDUCATION</div>
+              <div class="edu-box__title">B.Tech CSE — GLA University, Mathura</div>
+              <div class="edu-box__meta">Expected 2027 • CGPA: 7.16</div>
+            </div>
+            <div class="edu-box">
+              <div class="edu-box__label">EXPERIENCE SNAPSHOT</div>
+              <div class="edu-box__title">Freelance Web Dev &amp; Video Editor</div>
+              <div class="edu-box__meta">Former Operations Assistant • JSB CBSE (84.4%)</div>
+            </div>
+          </div>
+
+          <div class="signature-wrap" aria-label="Aman Ojha signature">
+            <svg class="signature-svg" viewBox="0 0 210 58" fill="none" role="img" aria-label="Aman Ojha calligraphic signature">
+              <path
+                d="M12 45C20 27 29 10 34 10C37 10 31 32 35 43M21 31C28 29 36 28 43 28M44 37C47 30 50 28 53 34C56 29 61 28 63 36C66 28 73 27 77 35C82 37 89 31 92 27C88 27 83 34 86 38C90 39 95 33 97 29C98 35 101 38 106 34C110 29 112 27 115 35C119 37 125 32 130 22C125 30 129 41 138 38C146 35 151 23 153 14C154 24 150 40 146 50C143 55 138 52 141 44C144 36 154 29 160 32C165 34 167 39 173 34C178 29 183 30 185 36C188 37 195 34 202 31"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <div class="about-quick-links">
+            <a href="./assets/Aman_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              DOWNLOAD CV <span aria-hidden="true">↓</span>
+            </a>
+            <a href="https://github.com/amanojha965" target="_blank" rel="noopener noreferrer" class="text-link-arrow">
+              GITHUB <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/aman-ojha-39688b253" target="_blank" rel="noopener noreferrer" class="text-link-arrow">
+              LINKEDIN <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="desk-frame-wrap">
+          <img
+            src="./assets/desk-frame.webp"
+            srcset="./assets/desk-frame-560.webp 560w, ./assets/desk-frame.webp 840w"
+            sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 380px"
+            width="840"
+            height="612"
+            loading="lazy"
+            decoding="async"
+            alt="Minimalist white desk featuring framed poster reading Clean Code Is Good Architecture"
+            class="desk-frame-img"
+          />
+          <div class="desk-caption">CLEAN CODE • SCALABLE SYSTEMS</div>
+        </div>
+
+        <div class="metrics-list" aria-label="Engineering highlights">
+          <div class="metric-row">
+            <span class="metric-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 12l10 5 10-5" />
+                <path d="M2 17l10 5 10-5" />
+              </svg>
+            </span>
+            <span class="metric-value">15+</span>
+            <span class="metric-label">PROJECTS BUILT &amp; SHIPPED</span>
+          </div>
+
+          <div class="metric-row">
+            <span class="metric-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polyline points="8,7 3,12 8,17" />
+                <polyline points="16,7 21,12 16,17" />
+                <line x1="14" y1="5" x2="10" y2="19" />
+              </svg>
+            </span>
+            <span class="metric-value">500+</span>
+            <span class="metric-label">DSA PROBLEMS SOLVED (JAVA)</span>
+          </div>
+
+          <div class="metric-row">
+            <span class="metric-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12,7 12,12 15.5,14" />
+              </svg>
+            </span>
+            <span class="metric-value">2+</span>
+            <span class="metric-label">YEARS FREELANCE &amp; DEV EXPERIENCE</span>
+          </div>
+
+          <div class="metric-row">
+            <span class="metric-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8.5" r="5" />
+                <path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5" />
+              </svg>
+            </span>
+            <span class="metric-value">3x</span>
+            <span class="metric-label">HACKATHON &amp; IDEATHON PODIUMS</span>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
-  </section>
-
-  <section id="experience">
-    <p class="section__text__p1">Explore My</p>
-    <h1 class="title">Skills</h1>
-
-    <div class="experience-details-container">
-      <div class="about-containers">
-
-        <div class="details-container">
-          <h2 class="experience-sub-title">Full Stack Development</h2>
-
-          <div class="article-container">
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>JavaScript</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>React.js</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Node.js</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Express.js</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>MongoDB</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>REST APIs</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
+    <!-- SECTION 4: TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">EXPLORE MY STACK</p>
+            <h2 class="section-heading">Technical <em>Skills</em></h2>
           </div>
+          <p class="eyebrow">FULL-STACK • BACKEND • ML • CREATIVE</p>
         </div>
 
-        <div class="details-container">
-          <h2 class="experience-sub-title">Tools, ML & Creative</h2>
+        <div class="skills-grid">
+          <div class="skill-col">
+            <div class="skill-col__head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <polyline points="8,7 3,12 8,17" />
+                  <polyline points="16,7 21,12 16,17" />
+                </svg>
+              </span>
+              <h3 class="skill-col__title">LANGUAGES</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">JavaScript (ES6+)</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+            </div>
+          </div>
 
-          <div class="article-container">
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Socket.io</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
+          <div class="skill-col">
+            <div class="skill-col__head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <rect x="3" y="4" width="18" height="15" rx="2" />
+                  <line x1="3" y1="9" x2="21" y2="9" />
+                </svg>
+              </span>
+              <h3 class="skill-col__title">FRONTEND &amp; DESKTOP</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Next.js</span>
+              <span class="skill-tag">Electron.js</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">Responsive UI/UX</span>
+              <span class="skill-tag">Technical SEO</span>
+            </div>
+          </div>
 
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>WebSockets</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
+          <div class="skill-col">
+            <div class="skill-col__head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <rect x="3" y="4" width="18" height="6" rx="1.5" />
+                  <rect x="3" y="14" width="18" height="6" rx="1.5" />
+                </svg>
+              </span>
+              <h3 class="skill-col__title">BACKEND &amp; APIS</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">FastAPI</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">Socket.io</span>
+              <span class="skill-tag">WebSockets</span>
+              <span class="skill-tag">Authentication (JWT)</span>
+              <span class="skill-tag">Event-Driven Architecture</span>
+            </div>
+          </div>
 
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Python</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Pandas / NumPy</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Scikit-learn</h3>
-                <p>Project Experience</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Git & GitHub</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>Postman</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>DaVinci Resolve</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>CapCut</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-
-            <article>
-              <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
-              <div>
-                <h3>MS Excel VBA</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
+          <div class="skill-col">
+            <div class="skill-col__head">
+              <span class="skill-icon-box" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <ellipse cx="12" cy="6" rx="7" ry="3" />
+                  <path d="M5 6v12c0 1.66 3.13 3 7 3s7-1.34 7-3V6" />
+                  <path d="M5 12c0 1.66 3.13 3 7 3s7-1.34 7-3" />
+                </svg>
+              </span>
+              <h3 class="skill-col__title">DATABASES, ML &amp; TOOLS</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">SQLite (WAL)</span>
+              <span class="skill-tag">Scikit-learn</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">Git &amp; GitHub</span>
+              <span class="skill-tag">Postman</span>
+              <span class="skill-tag">MS Excel (VBA)</span>
+              <span class="skill-tag">DaVinci Resolve</span>
+              <span class="skill-tag">CapCut</span>
+              <span class="skill-tag">AI-Assisted Dev (Claude, Stitch)</span>
+            </div>
           </div>
         </div>
-
       </div>
-    </div>
+    </section>
 
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
-  </section>
-
-  <section id="projects">
-    <p class="section__text__p1">Browse My Recent</p>
-    <h1 class="title">Projects</h1>
-
-    <div class="experience-details-container">
-      <div class="about-containers">
-
-        <div class="details-container color-container">
-          <div class="article-container">
-            <img src="./assets/project-1.png" alt="Real-Time Chat Application" class="project-img" />
+    <!-- SECTION 5: EXPERIENCE & LEADERSHIP SECTION -->
+    <section id="experience" class="section-block section-surface">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">LEADERSHIP &amp; WORK</p>
+            <h2 class="section-heading">Experience &amp; <em>Leadership</em></h2>
           </div>
-
-          <h2 class="experience-sub-title project-title">Real-Time Chat Application</h2>
-
-          <p>
-            Team lead project built using React.js, Node.js, Express.js, Socket.io, and MongoDB.
-            It includes WebSocket-based instant messaging, online user tracking, typing indicators,
-            and real-time message updates.
-          </p>
-
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn"
-              onclick="window.open('https://github.com/amanojha965/Real-Time-Chat-Application-Socket.io-Integration-/tree/Aman-dev', '_blank')">
-              GitHub
-            </button>
-
-            <button class="btn btn-color-2 project-btn"
-              onclick="location.href='https://chat-app-gxsl.onrender.com/login'">
-              Live Demo
-            </button>
-          </div>
-        </div>
-
-        <div class="details-container color-container">
-          <div class="article-container">
-            <img src="./assets/project-2.png" alt="Expense Tracker" class="project-img" />
-          </div>
-
-          <h2 class="experience-sub-title project-title">Expense Tracker</h2>
-
-          <p>
-            Full-stack expense tracking application with CRUD operations, real-time data management,
-            and a clean interface to record, manage, and track expenses digitally.
-          </p>
-
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn"
-              onclick="window.open('https://github.com/amanojha965/expense_tracker', '_blank')">
-              GitHub
-            </button>
-
-            <button class="btn btn-color-2 project-btn"
-              onclick="location.href='https://expense-tracker-ahhl.onrender.com/auth/login'">
-              Live Demo
-            </button>
-          </div>
-        </div>
-
-        <div class="details-container color-container">
-          <div class="article-container">
-            <img src="./assets/project-3.png" alt="House Price Prediction Model" class="project-img" />
-          </div>
-
-          <h2 class="experience-sub-title project-title">House Price Prediction Model</h2>
-
-          <p>
-            Machine learning regression project built with Python, Pandas, NumPy, and Scikit-learn
-            to predict house prices based on property features and data-driven prediction techniques.
-          </p>
-
-          <div class="btn-container">
-            <button class="btn btn-color-2 project-btn"
-              onclick="window.open('https://github.com/amanojha965', '_blank')">
-              GitHub
-            </button>
-
-            <button class="btn btn-color-2 project-btn" onclick="location.href='#'">
-              View Project
-            </button>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#leadership'" />
-  </section>
-
-  <section id="leadership">
-    <p class="section__text__p1">Leadership & Work</p>
-    <h1 class="title">Experience</h1>
-
-    <div class="experience-details-container">
-      <div class="about-containers">
-
-        <div class="details-container color-container">
-          <h2 class="experience-sub-title">Freelance Web Developer</h2>
-          <p>
-            2024 – Present<br /><br />
-            Developed and deployed responsive business portfolio websites using HTML5, CSS3,
-            JavaScript, and Bootstrap.
-          </p>
-        </div>
-
-        <div class="details-container color-container">
-          <h2 class="experience-sub-title">Freelance Video Editor</h2>
-          <p>
-            2022 – Present<br /><br />
-            Edited client projects using DaVinci Resolve and CapCut for social media and
-            promotional content.
-          </p>
-        </div>
-
-        <div class="details-container color-container">
-          <h2 class="experience-sub-title">Video Head — MediaScoop Club</h2>
-          <p>
-            GLA University<br /><br />
-            Managed video production, team coordination, and content delivery for club events
-            and campus media.
-          </p>
-        </div>
-
-        <div class="details-container color-container">
-          <h2 class="experience-sub-title">Operations Assistant</h2>
-          <p>
-            Jun 2023 – Dec 2023<br /><br />
-            Processed tender documents and automated billing workflows using Excel VBA macros.
-          </p>
-        </div>
-
-      </div>
-    </div>
-
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
-  </section>
-
-  <section id="contact">
-    <p class="section__text__p1">Get in Touch</p>
-    <h1 class="title">Contact Me</h1>
-
-    <div class="contact-info-upper-container">
-      <div class="contact-info-container">
-        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
-        <p>
-          <a href="mailto:amanojha965@gmail.com">amanojha965@gmail.com</a>
-        </p>
-      </div>
-
-      <div class="contact-info-container">
-        <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
-        <p>
-          <a href="https://www.linkedin.com/in/aman-ojha-39688b253" target="_blank" rel="noopener noreferrer">
-            LinkedIn
+          <a href="./assets/Aman_resume.pdf" target="_blank" rel="noopener noreferrer" class="text-link-arrow">
+            FULL RESUME PDF <span aria-hidden="true">↓</span>
           </a>
-        </p>
+        </div>
+
+        <div class="exp-list">
+          <article class="exp-row">
+            <div class="exp-meta">
+              <div class="exp-period">2024 – PRESENT</div>
+              <div class="exp-org">Self-Employed</div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Freelance Web Developer</h3>
+              <p class="exp-desc">
+                Developed and deployed responsive business portfolio websites using HTML5, CSS3,
+                JavaScript, and Bootstrap—including live production sites hosted at
+                <a href="https://www.amanojhadev.qzz.io/" class="inline-editorial-link">amanojhadev.qzz.io</a>.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-row">
+            <div class="exp-meta">
+              <div class="exp-period">2022 – PRESENT</div>
+              <div class="exp-org">Self-Employed</div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Freelance Video Editor</h3>
+              <p class="exp-desc">
+                Edited client projects using DaVinci Resolve and CapCut for social media and
+                promotional content, balancing pacing, color grading, and story-first delivery.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-row">
+            <div class="exp-meta">
+              <div class="exp-period">CAMPUS LEADERSHIP</div>
+              <div class="exp-org">GLA University</div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Video Head — MediaScoop Club</h3>
+              <p class="exp-desc">
+                Managed video production, cross-functional team coordination, and content delivery for
+                club events and official campus media across GLA University.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-row">
+            <div class="exp-meta">
+              <div class="exp-period">JUN 2023 – DEC 2023</div>
+              <div class="exp-org">Part-Time</div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Operations Assistant</h3>
+              <p class="exp-desc">
+                Processed tender documents and automated repetitive billing workflows using
+                custom MS Excel VBA macros to reduce manual entry errors.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SELECTED PROJECTS SHOWCASE (100% OF ALL 6 PROJECTS) -->
+    <section id="work" class="section-block">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">FEATURED WORK</p>
+            <h2 class="section-heading">Selected <em>Projects</em></h2>
+          </div>
+          <a href="./projects/" class="text-link-arrow">
+            VIEW ALL PROJECTS <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="work-grid">
+          <!-- Project 1: Cheesy Notes -->
+          <article class="work-card">
+            <a href="./projects/cheesy-notes/" class="project-thumb">
+              <img
+                src="./assets/project-cheesy-notes.webp"
+                srcset="./assets/project-cheesy-notes-520.webp 520w, ./assets/project-cheesy-notes.webp 800w"
+                sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 380px"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="Cheesy Notes dark desktop application mockup showing edge dock and pinned SQLite sticky cards"
+              />
+            </a>
+            <div class="work-card__body">
+              <div>
+                <h3 class="work-card__title"><a href="./projects/cheesy-notes/">CHEESY NOTES</a></h3>
+                <p class="work-card__subtitle">Offline Desktop App (Electron &amp; SQLite)</p>
+                <p class="work-card__desc">
+                  100% offline Windows sticky-notes workspace featuring a screen-edge dock, multi-window
+                  floating notes, local SQLite WAL persistence, and one-click JSON backups.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">Electron</span>
+                  <span class="tag-pill">React</span>
+                  <span class="tag-pill">SQLite WAL</span>
+                </div>
+              </div>
+              <div class="work-card__links">
+                <a href="./projects/cheesy-notes/" class="card-action-link">CASE STUDY →</a>
+                <a href="https://cheesy-notes-website.onrender.com/" target="_blank" rel="noopener noreferrer" class="card-action-link">LIVE SITE ↗</a>
+                <a href="https://cheesy-notes-website.onrender.com/download" target="_blank" rel="noopener noreferrer" class="card-action-link card-action-link--muted">DOWNLOAD ↗</a>
+                <a href="https://github.com/amanojha965" target="_blank" rel="noopener noreferrer" class="card-action-link card-action-link--muted">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Retail Analytics Engine -->
+          <article class="work-card">
+            <a href="./projects/retail-analytics-engine/" class="project-thumb">
+              <img
+                src="./assets/project-retail-analytics.webp"
+                srcset="./assets/project-retail-analytics-520.webp 520w, ./assets/project-retail-analytics.webp 800w"
+                sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 380px"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="Retail Analytics Engine light dashboard mockup showing revenue telemetry and FastAPI ETL pipeline"
+              />
+            </a>
+            <div class="work-card__body">
+              <div>
+                <h3 class="work-card__title"><a href="./projects/retail-analytics-engine/">RETAIL ANALYTICS ENGINE</a></h3>
+                <p class="work-card__subtitle">Full-Stack BI &amp; ETL Platform (FastAPI &amp; React)</p>
+                <p class="work-card__desc">
+                  Full-stack BI and automated ETL platform built with FastAPI and React to ingest POS CSV
+                  streams, normalize schemas, and render sub-20ms cohort and SKU dashboards.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">FastAPI</span>
+                  <span class="tag-pill">React</span>
+                  <span class="tag-pill">Python ETL</span>
+                </div>
+              </div>
+              <div class="work-card__links">
+                <a href="./projects/retail-analytics-engine/" class="card-action-link">CASE STUDY →</a>
+                <a href="https://analytics-frontend-fpu0.onrender.com" target="_blank" rel="noopener noreferrer" class="card-action-link">LIVE DEMO ↗</a>
+                <a href="https://github.com/amanojha965/Analytics-Dashboard-System" target="_blank" rel="noopener noreferrer" class="card-action-link card-action-link--muted">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Real-Time Chat Application (Chatty E2EE) -->
+          <article class="work-card">
+            <a href="./projects/chatty-e2ee/" class="project-thumb">
+              <img
+                src="./assets/project-chatty-e2ee.webp"
+                srcset="./assets/project-chatty-e2ee-520.webp 520w, ./assets/project-chatty-e2ee.webp 800w"
+                sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 380px"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="Chatty E2EE dark messaging interface mockup showing Socket.io online presence and encrypted chat"
+              />
+            </a>
+            <div class="work-card__body">
+              <div>
+                <h3 class="work-card__title"><a href="./projects/chatty-e2ee/">REAL-TIME CHAT (CHATTY E2EE)</a></h3>
+                <p class="work-card__subtitle">Team Lead • Socket.io &amp; MERN Stack</p>
+                <p class="work-card__desc">
+                  Team lead project built using React.js, Node.js, Express.js, Socket.io, and MongoDB.
+                  Includes WebSocket instant messaging, online user tracking, typing indicators, and instant updates.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">Socket.io</span>
+                  <span class="tag-pill">MERN</span>
+                  <span class="tag-pill">WebSockets</span>
+                </div>
+              </div>
+              <div class="work-card__links">
+                <a href="./projects/chatty-e2ee/" class="card-action-link">CASE STUDY →</a>
+                <a href="https://chat-app-gxsl.onrender.com/login" target="_blank" rel="noopener noreferrer" class="card-action-link">LIVE DEMO ↗</a>
+                <a href="https://github.com/amanojha965/Real-Time-Chat-Application-Socket.io-Integration-/tree/Aman-dev" target="_blank" rel="noopener noreferrer" class="card-action-link card-action-link--muted">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Expense Tracker (ExpenseIQ) -->
+          <article class="work-card">
+            <a href="./projects/expense-tracker/" class="project-thumb">
+              <img
+                src="./assets/project-expense-tracker.webp"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="ExpenseIQ full-stack expense tracker analytics dashboard screenshot"
+              />
+            </a>
+            <div class="work-card__body">
+              <div>
+                <h3 class="work-card__title"><a href="./projects/expense-tracker/">EXPENSE TRACKER (EXPENSEIQ)</a></h3>
+                <p class="work-card__subtitle">Full-Stack MERN • CRUD &amp; Analytics</p>
+                <p class="work-card__desc">
+                  Full-stack expense tracking application with CRUD operations, real-time data management,
+                  monthly income-vs-expense charts, and CSV/PDF export to track expenses digitally.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">React.js</span>
+                  <span class="tag-pill">Node.js</span>
+                  <span class="tag-pill">MongoDB</span>
+                </div>
+              </div>
+              <div class="work-card__links">
+                <a href="./projects/expense-tracker/" class="card-action-link">CASE STUDY →</a>
+                <a href="https://expense-tracker-ahhl.onrender.com/auth/login" target="_blank" rel="noopener noreferrer" class="card-action-link">LIVE DEMO ↗</a>
+                <a href="https://github.com/amanojha965/expense_tracker" target="_blank" rel="noopener noreferrer" class="card-action-link card-action-link--muted">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: House Price Prediction Model -->
+          <article class="work-card">
+            <a href="./projects/house-price-prediction/" class="project-thumb">
+              <img
+                src="./assets/project-house-price.webp"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="House Price Prediction Engine regression parity visualization"
+              />
+            </a>
+            <div class="work-card__body">
+              <div>
+                <h3 class="work-card__title"><a href="./projects/house-price-prediction/">HOUSE PRICE PREDICTION MODEL</a></h3>
+                <p class="work-card__subtitle">Supervised Regression ML (Python &amp; Scikit-learn)</p>
+                <p class="work-card__desc">
+                  Machine learning regression project built with Python, Pandas, NumPy, and Scikit-learn
+                  to predict house prices based on property features and data-driven prediction techniques.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">Python</span>
+                  <span class="tag-pill">Scikit-learn</span>
+                  <span class="tag-pill">Pandas / NumPy</span>
+                </div>
+              </div>
+              <div class="work-card__links">
+                <a href="./projects/house-price-prediction/" class="card-action-link">CASE STUDY →</a>
+                <a href="https://github.com/amanojha965" target="_blank" rel="noopener noreferrer" class="card-action-link card-action-link--muted">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Quantum Portfolio Optimizer -->
+          <article class="work-card">
+            <a href="./projects/quantum-portfolio-optimizer/" class="project-thumb">
+              <img
+                src="./assets/project-quantum-portfolio.webp"
+                srcset="./assets/project-quantum-portfolio-520.webp 520w, ./assets/project-quantum-portfolio.webp 800w"
+                sizes="(max-width: 640px) 92vw, (max-width: 1080px) 46vw, 380px"
+                width="800"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                alt="Quantum Portfolio Optimizer efficient frontier chart and asset allocation weights in Python"
+              />
+            </a>
+            <div class="work-card__body">
+              <div>
+                <h3 class="work-card__title"><a href="./projects/quantum-portfolio-optimizer/">QUANTUM PORTFOLIO OPTIMIZER</a></h3>
+                <p class="work-card__subtitle">QAOA &amp; ML Financial Modeling (Python)</p>
+                <p class="work-card__desc">
+                  Quantitative optimization engine pairing Markowitz mean-variance formulations with
+                  Quantum Approximate Optimization Algorithm (QAOA) circuits and covariance shrinkage.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">Python</span>
+                  <span class="tag-pill">QAOA</span>
+                  <span class="tag-pill">NumPy</span>
+                </div>
+              </div>
+              <div class="work-card__links">
+                <a href="./projects/quantum-portfolio-optimizer/" class="card-action-link">CASE STUDY →</a>
+                <a href="https://github.com/amanojha965" target="_blank" rel="noopener noreferrer" class="card-action-link card-action-link--muted">GITHUB ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: ACHIEVEMENTS & CERTIFICATIONS -->
+    <section id="achievements" class="section-block section-surface">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">MILESTONES &amp; CREDENTIALS</p>
+            <h2 class="section-heading">Achievements &amp; <em>Certifications</em></h2>
+          </div>
+          <p class="eyebrow">GLA UNIVERSITY • COMPETITIVE CODING</p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="ach-card">
+            <span class="ach-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="8.5" r="5" />
+                <path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5" />
+              </svg>
+            </span>
+            <span class="ach-kicker">CERTIFICATION • JOVAC</span>
+            <h3 class="ach-title">AI/ML Project-Based Learning</h3>
+            <p class="ach-desc">
+              Completed hands-on AI/ML certification building the House Price Prediction Model with
+              Python, Pandas, NumPy, and Scikit-learn alongside AI-assisted engineering workflows.
+            </p>
+          </article>
+
+          <article class="ach-card">
+            <span class="ach-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <polyline points="8,7 3,12 8,17" />
+                <polyline points="16,7 21,12 16,17" />
+                <line x1="14" y1="5" x2="10" y2="19" />
+              </svg>
+            </span>
+            <span class="ach-kicker">ALGORITHMIC PROBLEM SOLVING</span>
+            <h3 class="ach-title">500+ DSA Problems Solved (Java)</h3>
+            <p class="ach-desc">
+              Consistent algorithmic rigor across arrays, trees, graphs, recursion, and dynamic
+              programming in Java to design low-complexity backend logic.
+            </p>
+          </article>
+
+          <article class="ach-card">
+            <span class="ach-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                <path d="M6 4h12v6a6 6 0 0 1-12 0V4z" />
+                <line x1="12" y1="16" x2="12" y2="20" />
+                <line x1="8" y1="20" x2="16" y2="20" />
+              </svg>
+            </span>
+            <span class="ach-kicker">COMPETITIVE ENGINEERING</span>
+            <h3 class="ach-title">3x Hackathon &amp; Ideathon Podiums</h3>
+            <p class="ach-desc">
+              Recognized across rapid prototyping hackathons and ideathons for shipping functional
+              full-stack and technical product prototypes under tight deadlines.
+            </p>
+          </article>
+
+          <article class="ach-card">
+            <span class="ach-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </span>
+            <span class="ach-kicker">LEADERSHIP &amp; ACADEMICS</span>
+            <h3 class="ach-title">Team Lead &amp; MediaScoop Video Head</h3>
+            <p class="ach-desc">
+              Led MERN/Socket.io delivery for Chatty E2EE and directed campus video production at
+              GLA University while maintaining a 7.16 CGPA in B.Tech CSE.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8A: ENGINEERING BLOG PREVIEW STRIP -->
+    <section id="blog-preview" class="section-block">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">ENGINEERING WRITING</p>
+            <h2 class="section-heading">Latest from the <em>Blog</em></h2>
+          </div>
+          <a href="./blog/" class="text-link-arrow">
+            READ ALL ARTICLES <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div>
+              <div class="blog-card__meta">
+                <span class="tag-pill">DESKTOP ARCHITECTURE</span>
+                <span>Nov 18, 2026 • 6 min read</span>
+              </div>
+              <h3 class="blog-card__title">
+                <a href="./blog/offline-first-sqlite-wal-electron/">Designing Offline-First Desktop Apps with Electron &amp; SQLite WAL Mode</a>
+              </h3>
+              <p class="blog-card__excerpt">
+                How I engineered Cheesy Notes for sub-millisecond local persistence, multi-window concurrency, and strict Electron IPC isolation.
+              </p>
+            </div>
+            <div>
+              <a href="./blog/offline-first-sqlite-wal-electron/" class="text-link-arrow">READ ARTICLE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div>
+              <div class="blog-card__meta">
+                <span class="tag-pill">BACKEND &amp; WEBSOCKETS</span>
+                <span>Oct 04, 2026 • 5 min read</span>
+              </div>
+              <h3 class="blog-card__title">
+                <a href="./blog/scaling-realtime-websockets-socketio-mern/">Low-Latency Real-Time Presence &amp; Messaging with Socket.io and Node.js</a>
+              </h3>
+              <p class="blog-card__excerpt">
+                Lessons from leading Chatty E2EE: managing socket connection maps, debouncing typing indicators, and indexing MongoDB threads.
+              </p>
+            </div>
+            <div>
+              <a href="./blog/scaling-realtime-websockets-socketio-mern/" class="text-link-arrow">READ ARTICLE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div>
+              <div class="blog-card__meta">
+                <span class="tag-pill">TECHNICAL SEO</span>
+                <span>Aug 22, 2026 • 5 min read</span>
+              </div>
+              <h3 class="blog-card__title">
+                <a href="./blog/achieving-100-lighthouse-core-web-vitals/">Technical SEO &amp; Core Web Vitals: Achieving 100/100 Lighthouse Without Bloat</a>
+              </h3>
+              <p class="blog-card__excerpt">
+                How self-hosted variable WOFF2 fonts, explicit dimensions, semantic landmarks, and JSON-LD graphs deliver zero layout shift.
+              </p>
+            </div>
+            <div>
+              <a href="./blog/achieving-100-lighthouse-core-web-vitals/" class="text-link-arrow">READ ARTICLE <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8B: PASTEL LAVENDER FULL-WIDTH CTA BANNER -->
+    <section class="cta-banner-section" aria-label="Call to action">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <p class="eyebrow">OPEN TO SDE-1 ROLES &amp; FREELANCE PROJECTS</p>
+            <h2 class="cta-banner__title">Let's Build Something Remarkable Together.</h2>
+          </div>
+          <button type="button" class="btn btn-dark" data-open-contact>
+            GET IN TOUCH <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 8C: MULTI-COLUMN EDITORIAL FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand-lockup">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M4.5 29L13.5 7H16.5L25.5 29M8.2 21.5H21.8" stroke="#141414" stroke-width="2" stroke-linecap="square" />
+              <circle cx="25.5" cy="21" r="6.5" stroke="#5B549E" stroke-width="1.8" />
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">AMAN OJHA</span>
+              <span class="brand-role">FULL-STACK DEVELOPER</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            Engineering scalable web applications, offline desktop tools, and resilient backend architectures.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">QUICK LINKS</h2>
+          <ul class="footer-list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#skills" class="footer-link">Skills</a></li>
+            <li><a href="#experience" class="footer-link">Experience</a></li>
+            <li><a href="#work" class="footer-link">Work</a></li>
+            <li><a href="#achievements" class="footer-link">Achievements</a></li>
+            <li><a href="./blog/" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">PROJECTS &amp; LIVE</h2>
+          <ul class="footer-list">
+            <li><a href="https://cheesy-notes-website.onrender.com/features" target="_blank" rel="noopener noreferrer" class="footer-link">Cheesy Notes Features</a></li>
+            <li><a href="https://cheesy-notes-website.onrender.com/download" target="_blank" rel="noopener noreferrer" class="footer-link">Cheesy Notes Download</a></li>
+            <li><a href="https://analytics-frontend-fpu0.onrender.com" target="_blank" rel="noopener noreferrer" class="footer-link">Retail Analytics Live</a></li>
+            <li><a href="./projects/" class="footer-link">All Case Studies</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">CONTACT</h2>
+          <div class="footer-contact-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <polyline points="2,6 12,13 22,6" />
+            </svg>
+            <a href="mailto:amanojha965@gmail.com" class="footer-link">amanojha965@gmail.com</a>
+          </div>
+          <div class="footer-contact-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            <span class="footer-text">Mathura / Noida, Uttar Pradesh, India</span>
+          </div>
+          <div class="footer-contact-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="9,12.5 11,14.5 15.5,9.5" />
+            </svg>
+            <span class="footer-text">Open for SDE-1 &amp; Freelance</span>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">FOLLOW ME</h2>
+          <div class="social-icons">
+            <a href="https://github.com/amanojha965" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Aman Ojha on GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-6 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/aman-ojha-39688b253" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Aman Ojha on LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Aman Ojha on LeetCode">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M13.5 4.5L6.5 11.5a4.5 4.5 0 0 0 0 6.4l1.1 1.1a4.5 4.5 0 0 0 6.4 0l3.5-3.5" />
+                <line x1="12" y1="14.5" x2="20" y2="14.5" />
+              </svg>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Aman Ojha on X">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M4 4l16 16M20 4L4 20" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/aman_ojha965/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Aman Ojha on Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+              </svg>
+            </a>
+          </div>
+        </div>
       </div>
 
-      <div class="contact-info-container">
-        <img src="./assets/github.png" alt="GitHub icon" class="icon contact-icon" />
-        <p>
-          <a href="https://github.com/amanojha965" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </p>
+      <div class="footer-bottom">
+        <p class="footer-bottom__copy">© 2026 Aman Ojha. All Rights Reserved.</p>
       </div>
     </div>
-  </section>
-
-  <footer>
-    <nav>
-      <div class="nav-links-container">
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#leadership">Leadership</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-
-    <p>Copyright &#169; 2026 Aman Ojha. All Rights Reserved.</p>
   </footer>
 
-  <script src="script.js"></script>
-</body>
+  <!-- Interactive Contact Drawer -->
+  <div id="contact-drawer" class="contact-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawer-heading">
+    <div class="contact-drawer__backdrop" data-drawer-backdrop></div>
+    <div class="contact-drawer__panel">
+      <div>
+        <div class="drawer-header">
+          <div>
+            <p class="eyebrow">DIRECT INQUIRY</p>
+            <h2 id="drawer-heading" class="drawer-title">Let's Talk Engineering</h2>
+          </div>
+          <button type="button" id="contact-drawer-close" class="mobile-drawer__close" aria-label="Close contact drawer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
 
+        <div class="email-copy-card">
+          <div>
+            <div class="eyebrow" style="font-size:9.5px;margin-bottom:2px">EMAIL DIRECTLY</div>
+            <div class="email-copy-card__addr">amanojha965@gmail.com</div>
+          </div>
+          <button type="button" id="copy-email-btn" class="copy-btn" data-email="amanojha965@gmail.com">COPY EMAIL</button>
+        </div>
+        <div id="copy-feedback" class="sr-only" aria-live="polite"></div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-field">
+            <label for="cf-name" class="form-label">Your Name</label>
+            <input id="cf-name" name="name" type="text" class="form-input" placeholder="Recruiter or Client Name" required />
+          </div>
+          <div class="form-field">
+            <label for="cf-email" class="form-label">Your Email</label>
+            <input id="cf-email" name="email" type="email" class="form-input" placeholder="you@company.com" required />
+          </div>
+          <div class="form-field">
+            <label for="cf-scope" class="form-label">Topic</label>
+            <select id="cf-scope" name="scope" class="form-input">
+              <option value="SDE-1 / Software Engineer Role">SDE-1 / Software Engineer Role</option>
+              <option value="Full-Stack Web Application">Full-Stack Web Application</option>
+              <option value="Desktop / AI Solution">Desktop / AI Solution</option>
+              <option value="Technical SEO & Performance Audit">Technical SEO &amp; Performance Audit</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="cf-message" class="form-label">Project Brief or Opportunity</label>
+            <textarea id="cf-message" name="message" rows="4" class="form-textarea" placeholder="Share role details, timeline, or system requirements..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark" style="width:100%">
+            SEND MESSAGE <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <p class="footer-text">Mathura / Noida, UP, India • Open for SDE-1 &amp; Freelance</p>
+    </div>
+  </div>
+</body>
 </html>
